@@ -2,8 +2,8 @@
 
 FreeMyResource (FMR) is a Windows utility for reviewing running processes and services, choosing cleanup actions, managing installed apps, and maintaining cleanup profiles.
 
-## Current release
+## Current test release
 
-See the [v1.8.2 release](https://github.com/CloudyCodez/FMR/releases/tag/v1.8.2) for the Windows package and feature notes.
+See the [v1.9.1 release](https://github.com/CloudyCodez/FMR/releases/tag/v1.9.1) for the Windows x64 test package and release notes.
 
-Source code is closed source at this time. This repository publishes release builds only.
+The [changelog](CHANGELOG.md) summarizes changes from 1.8.1 through 1.9.1. Source code remains closed source; this repository publishes release builds and release information only.
