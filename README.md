@@ -8,6 +8,6 @@ Any issues or questions: https://discord.gg/NUUEjkGud
 
 ## Current release
 
-**1.9.2 Windows x64 test build** — [release notes and download](https://github.com/CloudyCodez/FMR/releases/tag/v1.9.2).
+**1.9.4 Windows x64 test build** — [release notes and download](https://github.com/CloudyCodez/FMR/releases/tag/v1.9.4).
 
 Source code is closed source at this time. This repository publishes release builds only.
